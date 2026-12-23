@@ -19,7 +19,7 @@ jobs:
           github_user_name: Ayesha-1095
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23D8C3A5&color_dots=4A3C30,6B5440,8B5E3C,B5503A,D8C3A5
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
