@@ -38,6 +38,8 @@ More projects from my degree are on their way, including dashboards, UX prototyp
 
 ## Contribution activity
 
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=14&duration=4000&pause=2000&color=D8C3A5&center=true&vCenter=true&width=700&lines=Auto-generated+from+my+real+commits+%E2%80%94+darker+%3D+no+activity%2C+brighter+%3D+more+commits" alt="Typing SVG" />
+
 <img src="https://raw.githubusercontent.com/Ayesha-1095/Ayesha-1095/output/github-contribution-grid-snake-dark.svg" width="100%">
 
 ## Let's connect
